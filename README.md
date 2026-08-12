@@ -23,12 +23,12 @@
 <br/>
 
 <p align="center">
-  <a href="#-getting-started">🚀 Getting Started</a> •
-  <a href="#-quick-start-guide">⚡ Quick Start</a> •
-  <a href="#contents">📚 Contents</a> •
-  <a href="#-communities--resources">🌐 Communities</a> •
-  <a href="CONTRIBUTING.md">🤝 Contribute</a> •
-  <a href="code_of_conduct.md">📜 Code of Conduct</a>
+  <a href="#-getting-started">Getting Started</a> •
+  <a href="#-quick-start-guide">Quick Start</a> •
+  <a href="#contents">Contents</a> •
+  <a href="#-communities--resources">Communities</a> •
+  <a href="CONTRIBUTING.md">Contribute</a> •
+  <a href="code_of_conduct.md">Code of Conduct</a>
 </p>
 
 <br/>
@@ -176,9 +176,9 @@ sudo apt install kitty zsh starship neofetch feh compton polybar
   - [Display Managers](#display-manager)
   - [Bootloaders (GRUB)](#grub)
   - [GTK/Qt Theming](#gtkqt-theming)
-- [📦 Dotfiles & Config Management](#-dotfiles--config-management) ✨ *NEW*
-- [🌐 Communities & Resources](#-communities--resources) ✨ *NEW*
-- [🛠️ Troubleshooting](#-troubleshooting) ✨ *NEW*
+- [📦 Dotfiles & Config Management](#-dotfiles--config-management)
+- [🌐 Communities & Resources](#-communities--resources)
+- [🛠️ Troubleshooting](#-troubleshooting)
 - [📥 Installation & Configuration](#-installation--configuration)
 - [🤝 Contribution](#-contribution)
 -->
@@ -228,9 +228,9 @@ sudo apt install kitty zsh starship neofetch feh compton polybar
   - [Display Managers](#display-manager)
   - [Bootloaders (GRUB)](#grub)
   - [GTK/Qt Theming](#gtkqt-theming)
-- [📦 Dotfiles & Config Management](#-dotfiles--config-management) ✨ *NEW*
-- [🌐 Communities & Resources](#-communities--resources) ✨ *NEW*
-- [🛠️ Troubleshooting](#-troubleshooting) ✨ *NEW*
+- [📦 Dotfiles & Config Management](#-dotfiles--config-management)
+- [🌐 Communities & Resources](#-communities--resources)
+- [🛠️ Troubleshooting](#-troubleshooting)
 - [📥 Installation & Configuration](#-installation--configuration)
 - [🤝 Contribution](#-contribution)
 
@@ -310,7 +310,7 @@ sudo apt install kitty zsh starship neofetch feh compton polybar
 ## 🎨 Color Schemes
 
 <details>
-<summary><b>🎨 Color Theory for Ricers</b></summary>
+<summary><b>Color Theory for Ricers</b></summary>
 
 A cohesive color scheme ties your entire desktop together. Key considerations:
 - **Contrast**: Ensure readability (WCAG AA minimum for text)
@@ -318,7 +318,7 @@ A cohesive color scheme ties your entire desktop together. Key considerations:
 - **Mood**: Dark themes reduce eye strain; light themes boost daytime productivity
 - **Accent Colors**: Use sparingly for highlights, buttons, and notifications
 
-> 🎯 **Pro Tip**: Use [Coolors](https://coolors.co) or [Huemint](https://huemint.com) to generate accessible palettes.
+> **Pro Tip**: Use [Coolors](https://coolors.co) or [Huemint](https://huemint.com) to generate accessible palettes.
 
 </details>
 
@@ -370,7 +370,7 @@ A cohesive color scheme ties your entire desktop together. Key considerations:
 ## 🔤 Fonts
 
 <details>
-<summary><b>🔤 Font Fundamentals</b></summary>
+<summary><b>Font Fundamentals</b></summary>
 
 | Type | Use Case | Examples |
 |------|----------|----------|
@@ -798,7 +798,7 @@ Dotfiles (`~/.config`, `~/.bashrc`, etc.) are your personalized system configs. 
 ## 🛠️ Troubleshooting ✨ *NEW*
 
 <details>
-<summary><b>❓ Common Issues & Fixes</b></summary>
+<summary><b>Common Issues & Fixes</b></summary>
 
 ### 🎨 Theme Not Applying?
 ```bash
