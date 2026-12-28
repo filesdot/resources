@@ -341,6 +341,7 @@ A cohesive color scheme ties your entire desktop together. Key considerations:
 | [pywal](https://github.com/dylanaraps/pywal) | Auto-generate themes from wallpapers | X11 + Wayland | Integrates with 50+ apps |
 | [wpgtk](https://github.com/deviantfero/wpgtk) | Theme/wallpaper manager with GUI | X11 + Wayland | Template system for bulk theming |
 | [Paletty](https://paletty.dev) | Browser-based palette generator | Web | Export to Kitty, Alacritty, Ghostty, etc. |
+| [Repaint](https://github.com/MohammedAMohsen/repaint-themes) | Recolor Ubuntu's Yaru theme (shell, GTK3/4, terminal) | X11 + Wayland | 45 palettes or one from your wallpaper; Ubuntu 24.04+ |
 
 ---
 
